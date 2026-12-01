@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q My_POS_Android_Project.zip -d source
+        run: unzip -q My_POS_Android_Project_v2.zip -d source
 
       - name: Build APK
         run: gradle -p source assembleDebug
